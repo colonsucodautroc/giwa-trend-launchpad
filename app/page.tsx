@@ -1,5 +1,9 @@
 'use client';
-
+declare global {
+  interface Window {
+    ethereum?: any;
+  }
+}
 import { useState, useEffect, useCallback } from 'react';
 import { createPublicClient, createWalletClient, custom, http, parseEther, formatEther, type Address, type Hash } from 'viem';
 import { 
